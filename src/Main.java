@@ -4,7 +4,7 @@ public class Main {
         ispis("Marko");
         ispis(33);
         System.out.println(zbroji(3, 87));
-        String s = "level";
+        String s = "ana ";
         boolean res = isPalindrome(s);
 
         if (res) {
@@ -38,7 +38,7 @@ public class Main {
 
 
         //Pretvaramo ga u mala slova da ne bude razlike case sensitive
-        string = string.toLowerCase();
+        string = string.toLowerCase().trim();
 
         // Obrnuti string
         String obrnuti = "";
